@@ -1,0 +1,20 @@
+name: ci
+on:
+  pull_request: # Trigger the workflow on pull requests targeting the main branch
+    branches: [main] 
+  push:   # Trigger the workflow on push events to the main branch
+    branches: [main]
+jobs:
+  client:
+    runs-on: ubuntu-latest # a physical computer tests workflows on Ubuntu
+    defaults:
+      run:
+        working-directory: client
+    steps:        # Steps define the sequence of tasks to be executed in the job
+      - uses: actions/checkout@v4       # downloads our code on this machine
+      - uses: actions/setup-node@v4     # downloads and installs Node.js on this machine
+        with:
+          node-version: lts/*
+      - run: npm ci                     # installs dependencies based on package-lock.json
+      - run: npm run lint               # runs the linter to check for code style issues Python syntax checks
+      - run: npm run build              # builds the project to check for compilation errors
