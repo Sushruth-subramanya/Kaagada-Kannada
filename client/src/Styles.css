@@ -1,0 +1,7 @@
+body { margin: 0; font-family: Georgia, serif; background: #f4f1ea; color: #222; }
+.screen { min-height: 100vh; display: grid; place-items: center; text-align: center; }
+/* .doodles { Karnataka doodle background goes here } */
+.card { width: min(340px, 85vw); padding: 32px; background: #fff; border: 1px solid #222; }
+form { display: grid; gap: 8px; }
+input, button { font: inherit; padding: 10px; border: 1px solid #222; background: #fff; color: #222; }
+button { cursor: pointer; }
