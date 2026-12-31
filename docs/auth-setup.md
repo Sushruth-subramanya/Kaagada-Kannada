@@ -1,7 +1,7 @@
 # Auth setup (LL-3)
 
 ## Flow
-Browser -> Cognito -> Google -> Cognito -> code -> tokens (with PKCE)
+Browser -> Cognito -> Google -> Cognito -> code generation -> tokens (with PKCE)
 
 ## Config (not secret)
 - Region: ap-southeast-2
